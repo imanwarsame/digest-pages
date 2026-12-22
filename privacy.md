@@ -15,4 +15,4 @@ from their websites.
 **Deletion:** the owner can delete the database at any time and revoke access at
 https://myaccount.google.com/permissions
 
-**Contact:** YOUR-CONTACT-EMAIL
+**Contact:** iwarsame38@gmail.com
